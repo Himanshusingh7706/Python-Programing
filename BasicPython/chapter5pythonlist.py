@@ -51,7 +51,7 @@ print(thislist[2:5])
 
 """Add List item in the list"""
 
-listitems = ["himanshu", "Ravi","Aditya" , "adviik"]
+listitems = ["Himanshu", "Ravi","Aditya" , "Adviik"]
 listitems.append("navin")
 print(listitems)
 
