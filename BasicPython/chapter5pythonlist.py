@@ -74,3 +74,10 @@ for x in thislist:
 thislistfruites = ["Apple", "Banana", "Mango", "Orange", "Grapes", "Papaya", "Pineapple", "Watermelon", "Muskmelon", "Guava", "Pomegranate", "Strawberry", "Cherry", "Kiwi"]
 for i in range(len(thislistfruites)):
     print(i , "Postion of element" , thislistfruites[i])
+
+
+himanshulist = ["apple" , "banana" , "cherry" , "Orange" , "Papaya" ]
+i = 0
+while i < len(thisList):
+    print(thisList[i])
+    i = i + 1
