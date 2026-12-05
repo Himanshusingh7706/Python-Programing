@@ -78,6 +78,6 @@ for i in range(len(thislistfruites)):
 
 himanshulist = ["apple" , "banana" , "cherry" , "Orange" , "Papaya" ]
 i = 0
-while i < len(thisList):
-    print(thisList[i])
+while i < len(himanshulist):
+    print(himanshulist[i])
     i = i + 1
